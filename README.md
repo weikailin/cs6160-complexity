@@ -21,6 +21,24 @@ Hence, we more often use *Complexity* in the course name for short.
 
 [(List of announcements)](#list-of-updates)
 
+### Class 25: Natural Proofs
+(Nov 30, 2026.)
+
+Nathan talked about the spectral expansion, i.e., the 2nd largest eigenvalue, of connected undirected graphs.
+The expansion almost immediately proves that random walks solve the connectivity problem on such graphs.
+Expander graphs are extremely useful, and they are applied to [prove the PCP Theorem](https://doi.org/10.1145/1236457.1236459).
+
+Deebak talked about communication complexity.
+Particularly, he showed that when Alice and Bob each holds a string $$x$$ and $$y$$, computing the equality of $$x$$ and $$y$$ requires at least $$n$$ bits of communication.
+Communication is a natural and sometimes bottleneck efficiency matric, and it is also applied to obtain other complexity lower bounds.
+
+I introduced natural proofs and the result of Razborov and Rudich (1994).
+They show that certain kinds of "proofs" cannot prove circuit lower bounds (so the quoted proofs are not really proofs), otherwise, we could refute the existence of the cryptographic object, subexponential one-way functions (OWFs).
+That explains why proving circuit lower bounds is hard, but it does not say anything about feasibility.
+If we believe OWFs exist and we want lower bounds, we better to look for other kinds of proofs.
+Also notice that Section 23.4 gives an unnatural proof.
+
+
 ### Class 24: Circuit Lower Bounds, Håstad's Switching Lemma
 (Nov 23, 2026.)
 
