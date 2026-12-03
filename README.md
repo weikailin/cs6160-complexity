@@ -21,6 +21,32 @@ Hence, we more often use *Complexity* in the course name for short.
 
 [(List of announcements)](#list-of-updates)
 
+### Class 26: Expander Graphs
+(Dec 2, 2026.)
+
+Avery talked about another circuit lower bound, for any distinct primes $$p, q$$, the function $$MOD_p$$ is not in the class $$\mathbf{ACC}^0_q$$.
+The function $$MOD_p(x_1, \dots x_t)$$ outputs 0 iff the summation $$x_1+\dots x_t = 0 \mod p$$
+The class $$\mathbf{ACC}^0_q$$ is similar to $$\mathbf{AC}^0$$, but it allows using $$MOD_q$$ gates in the circuits.
+The motivation and the result is to extend the impossibility on the parity, which is exactly $$MOD_2$$.
+
+We introduced expander graphs.
+There are two definitions.
+The first one is motivated by the probability distribution of random walk on the graph, and it is called spectral expansion due to the eigenvalue.
+The seecond one is considered by the edge connectivity on the graph, called eedge expansion.
+With proper parameters, each of the two implies the other, but there is a loss in the parameters.
+
+The above are just definitions, stating the desired properties.
+To see they exist, using probabilistic method, we can easily show that by sampling random graphs, we obtain edge expanders with a constant probability for any graph size $$n \in \N$$.
+That is, almost all graphs are expanders and achieve what we want!
+Indeed, that is an efficient way to get an expander: randomly sample a graph, calculate the eigenvalue, repeat if unsatisfactory.
+
+Next, the question is how to *deterministically* compute it for any given $$n$$.
+We do not want to use randomness partly because expanders are applied to derandomized.
+This is "[to find hay in a haystack" as the solution is so abundant](https://www.quantamagazine.org/why-mathematicians-cant-find-the-hay-in-a-haystack-20180917/).
+We talked about the earliest one by Margulis, it is simple to describe.
+See [the Abel Prize explanation in two pages](https://abelprize.no/sites/default/files/2021-04/Margulis_construction_expander_english.pdf).
+
+
 ### Class 25: Natural Proofs
 (Nov 30, 2026.)
 
