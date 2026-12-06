@@ -135,6 +135,8 @@ This is done by checking the Walsh-Hadamard code of $$\vec{v}$$ comes from the c
 This is done by checking linearity of the code of $$\vec{u}$$ as well as that of $$\vec{v}$$.
 Notice that the ordering of the equality checks does not matter, and the verifier rejects if any check fails (the ordering is just for the purpose of understanding).
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe22-nov16.pdf)
+
 
 ### Class 21: The PCP Theorem
 (Nov 9, 2026)
@@ -171,6 +173,8 @@ However, after the class with some thoughts, Jinye found and then fixed a bug in
 
 We stress that program checking is perhaps important when we consider AI models--they are black-boxes as we do not know how they work.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe20-nov4.pdf)
+
 
 ### Class 19: Class AM, Set Lower Bound Protocol
 (Nov 2, 2026)
@@ -198,6 +202,7 @@ The verifier samples and sends to prover a hash function $$h$$ and a random out 
 The prover shall find a string $$z$$ such that $$M(z)$$ accepts and $$h(z) = y$$.
 The trick holds by the probability of $$h$$ and $$y$$, and it is used in many ZKP protocols.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe19-nov2.pdf)
 
 
 ### Class 18: TQBF in IP
@@ -284,6 +289,8 @@ We showed the arithmetization of boolean formulas and then a *sumcheck* protocol
 It is cool as the arithmetization is a one-to-one mapping between boolean formulas and polynomials, but then we evaluate polynomials on non-binary values.
 
 We will finish the theorem next week. 
+
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe16-oct21.pdf)
 
 
 ### Class 15: Interactive Proofs, Graph Non-Isomorphism
