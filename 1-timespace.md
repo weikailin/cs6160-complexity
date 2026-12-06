@@ -53,6 +53,8 @@ That is indeed the case: look at the entire proof, only Claim 2 uses that SAT, o
 
 We introduced non-uniform Turing machines and the unary halting problem.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe10-sep28.pdf)
+
 
 ### Class 9: Alternating Turing Machine, Fortnow's Theorem
 (Sep 23, 2026)
