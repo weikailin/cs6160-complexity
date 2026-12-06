@@ -64,6 +64,8 @@ That explains why proving circuit lower bounds is hard, but it does not say anyt
 If we believe OWFs exist and we want lower bounds, we better to look for other kinds of proofs.
 Also notice that Section 23.4 gives an unnatural proof.
 
+(&#x1F4DD; no scribed notes.)
+
 
 ### Class 24: Circuit Lower Bounds, Håstad's Switching Lemma
 (Nov 23, 2026.)
@@ -86,6 +88,8 @@ Thus, $$k_0 = 10b$$ is a constant; this is WLOG because when we want a greater-t
 (I assumed that $$k_0 \le n^{1/100}$$, unnecessary.)
 Also notice that $$k_{i+1}$$ increases from $$k_i$$ by factor 2 because we want to amplify the probability of Switching Lemma when $$n_i$$ decreases.
 (I chose a constant $$k_i$$, maybe to weak in probability.)
+
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe24-nov23.pdf)
 
 
 ### Class 23: The PCP Theorem
@@ -151,6 +155,8 @@ We introduced Probabilistic Checkable Proofs (PCP), The PCP Theorem, and the equ
 While we didn't prove the equivalence, we illustrated PCP by proving that Graph Non-Isomorphism (GNI) is in the class $$\mathbf{PCP}(\poly(n), 1)$$, i.e., there is a PCP verifier using $$\poly(n)$$ random bits for GNI statements.
 It is educative to see that some bits in the PCP proof might never be used. (Wish, Deebak, and Nathan fixed the proof and saved me :) 
 We also stated that Approximate Independent Set is also NP-hard, for any constant approximation ratio $$< 1$$.
+
+(&#x1F4DD; no scribed notes.)
 
 
 ### Class 20: Program Checking
@@ -247,6 +253,8 @@ We can use the result that PRIMES is a problem in NP, which is nontrivial and re
 Alternatively, it is straightforward to see that PRIMES is in coNP because COMPOSITES is in NP.
 Then, we can reduce PRIMES to $$\mathit{\#SAT_D}$$ because TAUTOLOGY and thus $$\mathit{\#SAT_D}$$ is coNP-hard.
 That gives an interactive proof of PRIMES.
+
+(&#x1F4DD; no scribed notes.)
 
 
 ### Class 17: \#SATD in IP
