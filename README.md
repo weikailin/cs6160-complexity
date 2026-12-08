@@ -21,6 +21,32 @@ Hence, we more often use *Complexity* in the course name for short.
 
 [(List of announcements)](#list-of-updates)
 
+### Class 27: Expander Graphs
+(Dec 7, 2026.)
+
+We finished Quiz 2, which reviewed IP, PCP, and circuit lower bounds.
+
+Andrew talked about derandomization and Nisan-Wigderson PRG (PseudoRandom Generators).
+If you have seen PRGs in other contexts, such as cryptography or statistics, the definition of PRG here is different and tailored to the purpose of derandomization.
+Namely, the goal is to derandomize a complexity class (e.g., RL) and thus we wanted PRGs that fool algorithms in the class (RL for the example).
+Notice that there are also [*targeted* PRGs](https://arxiv.org/pdf/1610.01199), which are designed to fool only a given algorithm, which are also designed for the derandomization purpose.
+
+We introduced sorting networks, which restricts circuits by allowing only the comparator gates, where the correctness requires the output to be a sorted list.
+Because the network requires that all comparisons are fixed for any input, it is a significant restriction compared to comparison-based sorting algorithm.
+It was unclear whether we could still sort using $$O(n \log n)$$ comparisons in this model.
+Using constant-degree expander graphs, in 1983, [Ajtai-Komlós-Szemerédi constructed an optimal sorting network](https://dl.acm.org/doi/10.1145/800061.808726) that achieves size $$O(n \log n)$$ and depth $$O(\log n)$$.
+We just showed the very first step, that is to construct an $$\epsilon$$-halver with size $$O(n)$$ and depth $$O(1)$$ from constant-degree bipartite expanders.
+There are several steps to construct the full sorting, but the [AKS83] paper is compressed.
+I would be happy to talk about it if you are interested.
+
+Another highly related and magical implication is called superconcentrator graphs, [considered and defined by Valiant](https://dl.acm.org/doi/pdf/10.1145/800116.803752) due to the connection with circuit complexity.
+A superconcentrator is a (undirected) graph $$G$$, consisting of two disjoint sets of $$n$$ input and output nodes;
+Moreover, we require that for any $$k \le n$$ and any $$k$$-subset $$S$$ of input nodes and any $$k$$-subset $$T$$ of output nodes, there exists $$k$$ vertex-disjoint paths from $$S$$ to $$T$$.
+A trivial superconcentrator is to put $$n^2$$ edges, but we want to minimize the size.
+It was surprising that there exists superconcentrators of size $$O(n)$$, and we can construct them efficiently.
+Later, [Pippenger improved the depth](https://epubs.siam.org/doi/abs/10.1137/0206022) to $$O(\log n)$$ while preserving $$O(n)$$ size.
+
+
 ### Class 26: Expander Graphs
 (Dec 2, 2026.)
 
