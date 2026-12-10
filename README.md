@@ -46,6 +46,8 @@ A trivial superconcentrator is to put $$n^2$$ edges, but we want to minimize the
 It was surprising that there exists superconcentrators of size $$O(n)$$, and we can construct them efficiently.
 Later, [Pippenger improved the depth](https://epubs.siam.org/doi/abs/10.1137/0206022) to $$O(\log n)$$ while preserving $$O(n)$$ size.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe27-dec7.pdf)
+
 
 ### Class 26: Expander Graphs
 (Dec 2, 2026.)

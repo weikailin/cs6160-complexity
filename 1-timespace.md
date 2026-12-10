@@ -32,6 +32,8 @@ They model parallel computation.
 Afterward, we defined $$\mathbf{P}$$-completeness by log-space reductions, and we related classes $$\mathbf{P}$$, $$\mathbf{NC}$$, and $$\mathbf{L}$$.
 We omitted the proof, but we can prove that the circuit evaluation problem $$\mathit{CircEval}$$ is P-complete.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe11-sep30.pdf)
+
 
 ### Class 10: Fortnow's Theorem, Non-uniform Machines
 (Sep 28, 2026)
