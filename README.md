@@ -74,6 +74,8 @@ This is "[to find hay in a haystack" as the solution is so abundant](https://www
 We talked about the earliest one by Margulis, it is simple to describe.
 See [the Abel Prize explanation in two pages](https://abelprize.no/sites/default/files/2021-04/Margulis_construction_expander_english.pdf).
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe26-dec2.pdf)
+
 
 ### Class 25: Natural Proofs
 (Nov 30, 2026.)
@@ -138,6 +140,8 @@ The second and more important step is to improve the approximation to any $$\rho
 We improve this by constructing a new graph $$G'$$ that is larger than the first step $$G$$, where each vertex of $$G'$$ is a $$k$$-subset of vertices of $$G$$ for a constant $$k \ge 2$$, and the edges of $$G'$$ come from the *non-independent subsets* of $$G$$.
 Notice that my lecture and the textbook [missed the negation](arora-barak.md).
 Such self-improvement can be found in other combinatorial problems as well.
+
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe23-nov18.pdf)
 
 
 ### Class 22: The PCP Theorem
@@ -354,6 +358,7 @@ Another [proof by Gemini is copied here](99-IP-PSPACE.md), which gives a determi
 This is the first step toward proving $$\mathbf{IP} = \mathbf{PSPACE}$$.
 We will prove the second direction later.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe15-oct19.pdf)
 
 
 ### Class 14: Sipser–Gács–Lautemann Theorem, RL, BPL
