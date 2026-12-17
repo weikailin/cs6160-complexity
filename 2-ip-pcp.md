@@ -8,7 +8,7 @@ nav_exclude: false
 Interactive Proofs and Probabilistic Checkable Proof
 ----------------------------------------
 
-In this part, we go over the complexity of efficiently verifiable problems. $$\mathbf{IP}$$ and $$\mathbf{PCP}$$ are the main topics.
+In this part, we go over the complexity of efficiently verifiable problems. We begin with probabilistic classes, $$\mathbf{BPP}$$, $$\mathbf{RP}$$ and the space-bounded $$\mathbf{BPL}$$, $$\mathbf{RL}$$. We then move into the main classes, $$\mathbf{IP}$$ and $$\mathbf{PCP}$$.
 
 List of updates and notes:
 
