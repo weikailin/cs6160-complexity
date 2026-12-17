@@ -36,8 +36,10 @@ Outline to Date
    [&#x1F4DD; Scribed notes.](assets/pdf/cs6160-scribe9-sep23.pdf)
 
 1. Proof of Fortnow's theorem. Definition of non-uniform TMs.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe10-sep28.pdf)
 
 1. Non-uniform hierarchy. NC. AC. P-completeness.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe11-sep30.pdf)
    
    (End of September.)
 
@@ -45,16 +47,21 @@ Outline to Date
    [&#x1F4DD; Scribed notes.](assets/pdf/cs6160-scribe12-oct7.pdf)
 
 1. BPP in P/Poly.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe13-oct12.pdf)
 
 1. Sipser–Gács–Lautemann Theorem. RL and BPL.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe14-oct14.pdf)
 
 1. Interactive proofs. Graph non-isomorphism.
 
 1. \#SATD. Arithmetization.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe16-oct21.pdf)
 
 1. \#SATD in IP.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe17-oct26.pdf)
 
 1. TQBF in IP.
+   (&#x1F4DD; no scribed notes.)
    
    (End of October.)
 
