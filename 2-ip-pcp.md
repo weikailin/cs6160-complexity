@@ -35,6 +35,8 @@ We improve this by constructing a new graph $$G'$$ that is larger than the first
 Notice that my lecture and the textbook [missed the negation](arora-barak.md).
 Such self-improvement can be found in other combinatorial problems as well.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe23-nov18.pdf)
+
 
 ### Class 22: The PCP Theorem
 (Nov 16, 2026.)
@@ -250,6 +252,7 @@ Another [proof by Gemini is copied here](99-IP-PSPACE.md), which gives a determi
 This is the first step toward proving $$\mathbf{IP} = \mathbf{PSPACE}$$.
 We will prove the second direction later.
 
+[&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe15-oct19.pdf)
 
 
 ### Class 14: Sipser–Gács–Lautemann Theorem, RL, BPL
