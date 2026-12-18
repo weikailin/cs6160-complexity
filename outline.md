@@ -53,6 +53,7 @@ Outline to Date
    [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe14-oct14.pdf)
 
 2. Interactive proofs. Graph non-isomorphism.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe15-oct19.pdf)
 
 2. \#SATD. Arithmetization.
    [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe16-oct21.pdf)
@@ -66,14 +67,31 @@ Outline to Date
    (End of October.)
 
 2. AM. Set lower bound protocol.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe19-nov2.pdf)
 
 2. Program checking.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe20-nov4.pdf)
 
 2. PCP theorem.
+   (&#x1F4DD; no scribed notes.)
 
 2. Baby PCP theorem for QuadEqual.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe22-nov16.pdf)
 
 2. Hardness of approximation, IndepSet.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe23-nov18.pdf)
+
+3. AC0 lower bound. Håstad's switching lemma.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe24-nov23.pdf)
+
+3. Natural proofs.
+   (&#x1F4DD; no scribed notes.)
+
+3. Expander graphs.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe26-dec2.pdf)
+
+3. Sorting networks.
+   [&#x1F4DD; Scribed notes](assets/pdf/cs6160-scribe27-dec7.pdf)
 
 
 Tentative Outline
